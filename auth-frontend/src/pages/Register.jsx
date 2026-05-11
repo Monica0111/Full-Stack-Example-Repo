@@ -52,7 +52,7 @@ function Register() {
   return (
     <div style={styles.container}>
       <div style={styles.card}>
-        <h2 style={styles.title}>Create Account</h2>
+        <h2 style={styles.title}>Create Your Account Praga</h2>
 
         <form onSubmit={submit}>
           <input
